@@ -4,17 +4,17 @@ Welcome to the springCRUD wiki!
 
 ### GET API's
 
-1. /getAllStudent
+1. getAllStudent\
 get list of all the students
 
-2. /getStudent?id=1
+2. getStudent?id=1\
 get list of all the students with given id
 
-3. getStudentByName?name=jerry
+3. getStudentByName?name=jerry\
 get list of all the students with given name
 
 
 ### POST API's
 
-1. /addStudent
+1. addStudent\
 add student object to DB
